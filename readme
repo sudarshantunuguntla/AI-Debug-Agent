@@ -1,0 +1,9 @@
+Setting up venv
+python -m venv .venv
+.venv\Scripts\activate
+
+installing packages
+pip install fastapi pydantic uvicorn
+
+to start the app 
+uvicorn app:app --reload
